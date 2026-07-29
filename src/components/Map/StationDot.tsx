@@ -24,7 +24,7 @@ export function StationDot({ station, color, isSelected = false, onSelect }: Pro
 
   return (
     <g
-      className="group cursor-pointer outline-none transition duration-200 hover:scale-105"
+      className="group cursor-pointer outline-none"
       role="button"
       tabIndex={0}
       aria-label={`Open ${station.name} station dashboard`}
@@ -50,7 +50,6 @@ export function StationDot({ station, color, isSelected = false, onSelect }: Pro
           fill="none"
           stroke={dotColor}
           strokeWidth={2}
-          className="animate-pulse"
         />
       )}
 
@@ -62,7 +61,6 @@ export function StationDot({ station, color, isSelected = false, onSelect }: Pro
         stroke={dotColor}
         strokeWidth={isSelected ? 4 : 3}
         strokeDasharray={isUc ? '4,3' : undefined}
-        className="transition-all duration-200"
       />
 
       {/* label */}
